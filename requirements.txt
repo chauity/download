@@ -1,0 +1,7 @@
+# 零依赖：本下载器仅使用 Python 标准库（urllib / threading / tkinter / hashlib）。
+# 无需 pip install 任何第三方包。
+#
+# 运行环境要求：
+#   - Python 3.7+（推荐 3.10+）
+#   - Windows 安装 Python 时请勾选 "tcl/tk and IDLE"（tkinter 随附）
+#   - Linux/Mac 一般自带 tkinter；若缺失可 `sudo apt install python3-tk`
